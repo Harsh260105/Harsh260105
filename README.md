@@ -1,105 +1,73 @@
-<h1 align="center">Hi 👋, I'm Harsh Patel</h1>
+<h1 align="center">Hi, I'm Harsh Patel</h1>
 
 <h3 align="center">
-Software Engineer | Full-Stack Developer | AWS Solutions Architect Associate | React, .NET & Spring Boot | Cloud & Backend Enthusiast
+Software Engineer | Backend & Full-Stack (.NET, React, Node.js) | AWS Certified Solutions Architect – Associate
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harsh260105&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <a href="https://harshpatel.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-harshpatel.is--a.dev-0e75b6?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/harsh-patel-b85303256/"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Harsh_Patel_2601/"><img src="https://img.shields.io/badge/LeetCode-Harsh__Patel__2601-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/Harsh_Patel_0265"><img src="https://img.shields.io/badge/HackerRank-Harsh__Patel__0265-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+  <a href="mailto:harsh.work260@gmail.com"><img src="https://img.shields.io/badge/Email-harsh.work260@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harsh260105&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
 
-## 🚀 About Me
+### About Me
 
-* 🎓 Computer Engineering Student
-* 💼 Software Development Intern at Roima Intelligence
-* ☁️ AWS Certified Solutions Architect – Associate
-* 🌱 Currently exploring Cloud Architecture, System Design, DevOps, and Distributed Systems
-* 🏗️ Experienced in building full-stack applications using React, Next.js, .NET, Spring Boot, Node.js, PostgreSQL, and AWS
+- **Software Engineer** at **Roima Intelligence India** (Ahmedabad), contributing to enterprise cloud-native software, internal libraries, and industrial data platforms.
+- **B.Tech in Computer Engineering** — DEPSTAR, CHARUSAT (2022–2026 | CGPA: 9.13).
+- Focused on **backend engineering, distributed systems, full-stack web development, and AWS cloud architecture**.
+- Currently deepening my work in **system design, asynchronous messaging, observability, and cloud-native infrastructure**.
 
-### 📌 Recent Experience
-
-* A large-scale Recruitment Management System using .NET and React.
-* Worked with Spring Boot, .NET, React, SQL, Git, and REST APIs during my internship
-* Contributed to internal enterprise applications, feature development, bug fixing, and maintenance
-* Hands-on experience with modern development workflows and collaborative software engineering practices
-
-### 🌐 Portfolio
-
-* Portfolio: https://harsh-patel-portfolio.vercel.app
-* LinkedIn: https://www.linkedin.com/in/harshpatel2601
-* GitHub: https://github.com/Harsh260105
 ---
 
-### 🌐 Connect with Me
+### Experience
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/harshpatel2601" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://leetcode.com/u/Harsh_Patel_2601/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/Harsh_Patel_0265" target="blank">
-    <img align="center" src="https://cdn.worldvectorlogo.com/logos/hackerrank.svg" alt="HackerRank" height="30" width="40" />
-  </a>
+- **Junior Software Engineer — Roima Intelligence India** *(Jul 2026 – Present)*
+  - Contributing to **TilliT**, a cloud-native MES platform for digital plants, PLC data integration, and production operations, alongside internal libraries and enterprise applications across cloud and client-server environments.
+- **Software Engineering Intern — Roima Intelligence India** *(Jan 2026 – Jul 2026)*
+  - Built enterprise web applications and REST APIs using **ASP.NET Core, Spring Boot, SQL Server, and React.js**, including a **Recruitment Management System** and **HRMS platform**.
+
+---
+
+### Featured Projects
+
+| Project | Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| **Distributed Job Queue Engine** | Decoupled background task processor with Transactional Outbox pattern, idempotent consumers, exponential backoff retries, Dead-Letter Queues (DLQ) with manual requeue APIs, OpenTelemetry/Prometheus metrics, and a real-time SignalR dashboard. | `ASP.NET Core` `RabbitMQ` `MassTransit` `PostgreSQL` `React` `SignalR` `Docker` `OpenTelemetry` `Prometheus` |
+| **Recruitment Management Portal** | End-to-end hiring platform with role-based access control, candidate lifecycle tracking, interview scheduling, offer management, and analytics dashboards. | `ASP.NET Core` `MS SQL Server` `React.js` `REST API` |
+| **FinWise** | Financial management platform with multi-account tracking, smart budgeting, AI receipt scanning via Google Gemini API, Razorpay payments, and automated recurring alerts/reports. | `Next.js` `Supabase` `Prisma` `Clerk` `Gemini API` `ArcJet` `Inngest` |
+
+---
+
+### Tech Stack
+
+- **Languages:** C#, TypeScript, JavaScript, SQL, Python, C++, C
+- **Backend & Messaging:** ASP.NET Core, Node.js, Express.js, Spring Boot, REST APIs, SignalR, RabbitMQ, MassTransit
+- **Frontend:** React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand
+- **Databases & Caching:** PostgreSQL, MS SQL Server, MongoDB, MySQL, Redis
+- **Cloud, DevOps & Observability:** AWS, Docker, Git, GitHub, Supabase, OpenTelemetry, Prometheus, Postman
+
+---
+
+### Certifications
+
+- **AWS Certified Solutions Architect – Associate** (SAA-C03)
+- **Microsoft Certified: Azure AI Fundamentals** (AI-900)
+- **IBM Certified:** Node.js & MongoDB – Developing Back-End Database Applications
+- **HackerRank Certified:** Software Engineer, SQL, REST API
+
+---
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh260105&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=harsh260105&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
-
----
-
-### 🛠️ Languages & Tools
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnet/dotnet-original-wordmark.svg" alt="ASP.NET CORE" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="SpringBoot" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="Sass" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="GCP" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-</p>
-
----
-
-### 💬 Ask Me About
-
-* Full-Stack Development
-* React & Next.js
-* .NET
-* Spring Boot
-* Node.js
-* AWS Cloud Architecture
-* PostgreSQL & Databases
-* System Design Fundamentals
-* Docker & Cloud Deployments
-
-### 📫 Reach Me
-
-* Email: [harsh.work260@gmail.com](mailto:harsh.work260@gmail.com)
-
-### 📊 GitHub Stats
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harsh260105&show_icons=true&locale=en&layout=compact" alt="Top Languages" />
-</p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harsh260105&show_icons=true&locale=en" alt="GitHub Stats" /></p>
-
----
-
