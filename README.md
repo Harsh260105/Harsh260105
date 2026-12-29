@@ -1,73 +1,102 @@
-<h1 align="center">Hi, I'm Harsh Patel</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" width="100%" alt="Harsh Patel. I build backends that keep working when parts of them don't. Diagram: a worker fails, its message returns to the queue, and another worker delivers it." />
+</picture>
 
-<h3 align="center">
-Software Engineer | Backend & Full-Stack (.NET, React, Node.js) | AWS Certified Solutions Architect – Associate
-</h3>
+Software engineer in Ahmedabad, working on **[TilliT](https://tillit.cloud)**, a cloud-native manufacturing platform, at Roima Intelligence. Factories don't pause for a failed deploy, so I care about what happens after the happy path: retries, duplicates, outages and recovery.
 
-<p align="center">
-  <a href="https://harshpatel.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-harshpatel.is--a.dev-0e75b6?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/harsh-patel-b85303256/"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Harsh_Patel_2601/"><img src="https://img.shields.io/badge/LeetCode-Harsh__Patel__2601-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.hackerrank.com/profile/Harsh_Patel_0265"><img src="https://img.shields.io/badge/HackerRank-Harsh__Patel__0265-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-  <a href="mailto:harsh.work260@gmail.com"><img src="https://img.shields.io/badge/Email-harsh.work260@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+[Portfolio](https://harshpatel.is-a.dev/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/harsh-patel-b85303256/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Harsh_Patel_2601/) &nbsp;·&nbsp; [HackerRank](https://www.hackerrank.com/profile/Harsh_Patel_0265) &nbsp;·&nbsp; [harsh.work260@gmail.com](mailto:harsh.work260@gmail.com)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=harsh260105&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
+<br />
 
----
+## Selected work
 
-### About Me
+### [steadybeat](https://github.com/Harsh260105/steadybeat)
 
-- **Software Engineer** at **Roima Intelligence India** (Ahmedabad), contributing to enterprise cloud-native software, internal libraries, and industrial data platforms.
-- **B.Tech in Computer Engineering** — DEPSTAR, CHARUSAT (2022–2026 | CGPA: 9.13).
-- Focused on **backend engineering, distributed systems, full-stack web development, and AWS cloud architecture**.
-- Currently deepening my work in **system design, asynchronous messaging, observability, and cloud-native infrastructure**.
+Health telemetry for a fleet of laptops. A small Go agent keeps measuring while the device is offline and catches up later, without storing anything twice.
 
----
+`Go` `Python` `TimescaleDB` `React` `mTLS` `nginx`
 
-### Experience
+<details>
+<summary>How a measurement survives a crash, an outage and a lost reply</summary>
+<br />
 
-- **Junior Software Engineer — Roima Intelligence India** *(Jul 2026 – Present)*
-  - Contributing to **TilliT**, a cloud-native MES platform for digital plants, PLC data integration, and production operations, alongside internal libraries and enterprise applications across cloud and client-server environments.
-- **Software Engineering Intern — Roima Intelligence India** *(Jan 2026 – Jul 2026)*
-  - Built enterprise web applications and REST APIs using **ASP.NET Core, Spring Boot, SQL Server, and React.js**, including a **Recruitment Management System** and **HRMS platform**.
+```mermaid
+flowchart LR
+  subgraph device
+    C[collectors] --> B[batcher] --> Q[(queue on disk)] --> S[sender]
+  end
+  S -- "mutual TLS" --> G[gateway] --> I[ingest API]
+  I -- "one transaction" --> T[(TimescaleDB)]
+  I -. "acknowledged" .-> S
+  S -. "only now removed" .-> Q
+```
 
----
+- Batches are checksummed and flushed to disk before they are sent. A crash costs at most the last minute.
+- If a reply gets lost, the agent sends the batch again and the database recognises its ID.
+- Each device creates its own private key, which never leaves it. Revoking a device locks it out.
 
-### Featured Projects
+</details>
 
-| Project | Highlights | Tech Stack |
-| :--- | :--- | :--- |
-| **Distributed Job Queue Engine** | Decoupled background task processor with Transactional Outbox pattern, idempotent consumers, exponential backoff retries, Dead-Letter Queues (DLQ) with manual requeue APIs, OpenTelemetry/Prometheus metrics, and a real-time SignalR dashboard. | `ASP.NET Core` `RabbitMQ` `MassTransit` `PostgreSQL` `React` `SignalR` `Docker` `OpenTelemetry` `Prometheus` |
-| **Recruitment Management Portal** | End-to-end hiring platform with role-based access control, candidate lifecycle tracking, interview scheduling, offer management, and analytics dashboards. | `ASP.NET Core` `MS SQL Server` `React.js` `REST API` |
-| **FinWise** | Financial management platform with multi-account tracking, smart budgeting, AI receipt scanning via Google Gemini API, Razorpay payments, and automated recurring alerts/reports. | `Next.js` `Supabase` `Prisma` `Clerk` `Gemini API` `ArcJet` `Inngest` |
+### [tokenweir](https://github.com/Harsh260105/tokenweir)
 
----
+One OpenAI-compatible endpoint in front of several LLM providers, with budgets, rate limits, failover and masking of personal data.
 
-### Tech Stack
+`Python` `FastAPI` `Redis` `Lua` `PostgreSQL` `OpenTelemetry` `Grafana`
 
-- **Languages:** C#, TypeScript, JavaScript, SQL, Python, C++, C
-- **Backend & Messaging:** ASP.NET Core, Node.js, Express.js, Spring Boot, REST APIs, SignalR, RabbitMQ, MassTransit
-- **Frontend:** React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand
-- **Databases & Caching:** PostgreSQL, MS SQL Server, MongoDB, MySQL, Redis
-- **Cloud, DevOps & Observability:** AWS, Docker, Git, GitHub, Supabase, OpenTelemetry, Prometheus, Postman
+<details>
+<summary>How a request is paid for before it is sent</summary>
+<br />
 
----
+```mermaid
+sequenceDiagram
+  participant App
+  participant Gateway
+  participant Redis
+  participant A as Provider A
+  participant B as Provider B
+  App->>Gateway: chat request
+  Gateway->>Redis: reserve the most it can cost
+  Redis-->>Gateway: within budget
+  Gateway-xA: request fails
+  Gateway->>B: same request
+  B-->>Gateway: answer
+  Gateway->>Redis: settle the real cost
+  Gateway-->>App: answer
+```
 
-### Certifications
+- The check and the reservation are one atomic Lua script, so parallel requests can't both spend the last cent.
+- Streams can fail over too, until the first token has been sent.
+- Personal data is masked before a provider sees it, and put back in the answer.
 
-- **AWS Certified Solutions Architect – Associate** (SAA-C03)
-- **Microsoft Certified: Azure AI Fundamentals** (AI-900)
-- **IBM Certified:** Node.js & MongoDB – Developing Back-End Database Applications
-- **HackerRank Certified:** Software Engineer, SQL, REST API
+</details>
 
----
+### Distributed job queue
 
-### GitHub Stats
+Background jobs that don't get lost between the database and the broker, using a transactional outbox, idempotent consumers, and a dead-letter queue you can requeue by hand. A live dashboard shows every job.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh260105&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=harsh260105&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
+`ASP.NET Core` `RabbitMQ` `MassTransit` `PostgreSQL` `SignalR` `React`
+
+### Also
+
+- **[Recruitment management](https://github.com/Harsh260105/Recruitment-Process-Management)**: hiring from application to offer, with role-based access and interview scheduling. `ASP.NET Core` `SQL Server` `React`
+- **[FinWise](https://github.com/Harsh260105/FinWise)**: personal finance with budgets, receipt scanning and scheduled reports. `Next.js` `Supabase` `Prisma` `Inngest`
+
+<br />
+
+## Toolbox
+
+| | |
+| :-- | :-- |
+| **Most days** | C#, TypeScript, SQL, ASP.NET Core, Node.js, React |
+| **Also at home in** | Python, FastAPI, Go, Next.js, Spring Boot |
+| **Data and messaging** | PostgreSQL, SQL Server, TimescaleDB, Redis, MongoDB, RabbitMQ |
+| **Running it** | AWS, Docker, Podman, OpenTelemetry, Prometheus, Grafana |
+
+**Certified:** AWS Solutions Architect Associate · Azure AI Fundamentals · IBM Node.js and MongoDB
+
+**Studied:** B.Tech in Computer Engineering, CHARUSAT, 2022 to 2026, CGPA 9.13
+
+<br />
+
+<sub>The header is a hand-written SVG, <a href="assets/make_header.py">drawn by a short script</a>. No trackers, no stat cards.</sub>
