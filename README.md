@@ -98,5 +98,3 @@ Background jobs that don't get lost between the database and the broker, using a
 **Studied:** B.Tech in Computer Engineering, CHARUSAT, 2022 to 2026, CGPA 9.13
 
 <br />
-
-<sub>The header is a hand-written SVG, <a href="assets/make_header.py">drawn by a short script</a>. No trackers, no stat cards.</sub>
